@@ -4,6 +4,7 @@
 
 - `app/points.py` ポイントの計算
 - `app/db.py` テーブルの定義
+- `scripts/backfill_points.py` 日用品に付いていたポイントを過去の明細から取り消す
 - `tests/` テスト
 
 ```bash

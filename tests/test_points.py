@@ -16,6 +16,9 @@ class AddOrderItemTest(unittest.TestCase):
     def test_food_earns_points(self):
         self.assertEqual(self.points_of(add_order_item(self.conn, 1, "food", 1000)), 10)
 
+    def test_daily_goods_earn_no_points(self):
+        self.assertIsNone(self.points_of(add_order_item(self.conn, 2, "daily", 2000)))
+
     def test_unknown_product_is_rejected(self):
         with self.assertRaises(ValueError):
             add_order_item(self.conn, 99, "food", 1000)
