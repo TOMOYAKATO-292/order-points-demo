@@ -6,7 +6,6 @@ CREATE TABLE IF NOT EXISTS products (
     name TEXT NOT NULL
 );
 
--- product_id に外部キーは張らない。販売を終えた商品は products から削除されるため
 CREATE TABLE IF NOT EXISTS order_items (
     id         INTEGER PRIMARY KEY,
     product_id INTEGER NOT NULL,
